@@ -1,0 +1,94 @@
+.memoria-container {
+  text-align: center;
+  background: #0d0d0d;
+  color: white;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.panel-info {
+  margin: 15px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.panel-info select {
+  font-size: 1rem;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+.tablero-memoria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  max-width: 400px;
+  margin: 20px auto;
+  gap: 10px;
+}
+
+.carta {
+  perspective: 800px;
+  cursor: pointer;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  position: relative;
+}
+
+.cara {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  backface-visibility: hidden;
+  transition: transform 0.4s;
+}
+
+.cara-frontal {
+  background: #444;
+}
+
+.cara-trasera {
+  background: #1abc9c;
+  transform: rotateY(180deg);
+}
+
+.carta.volteada .cara-frontal {
+  transform: rotateY(180deg);
+}
+
+.carta.volteada .cara-trasera {
+  transform: rotateY(0deg);
+}
+
+.resultado {
+  background: #222;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px #0ff;
+}
+
+.btn-volver {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-volver:hover {
+  background-color: #666;
+}
+
+
+  

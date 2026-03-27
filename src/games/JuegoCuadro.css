@@ -1,0 +1,66 @@
+/* src/games/JuegoCuadro.css */
+.cuadro-container {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to bottom right, #111, #333);
+  color: #fff;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.cuadro {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.cuadro.cuadro {
+  background-color: #00ccff;
+  border-radius: 12px;
+  box-shadow: 0 0 10px #00ccff;
+}
+
+.cuadro.circulo {
+  background-color: #ff4081;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #ff4081;
+}
+
+.cuadro.imagen {
+  background-color: transparent;
+  box-shadow: none;
+}
+
+
+.resultado {
+  background-color: #222;
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00ccff;
+}
+
+.btn-volver {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 1rem;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-volver:hover {
+  background-color: #666;
+}
+
+  
